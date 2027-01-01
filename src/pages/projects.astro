@@ -1,51 +1,41 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
-import HorizontalCard from "../components/HorizontalCard.astro";
 ---
 
-<BaseLayout title = "Projects" sideBarActiveItemID="projects">
-  <div>
-    <div class="text-3xl w-full font-bold mb-5">Projects Header</div>
+<BaseLayout title="Projects | Olamide Salau" sideBarActiveItemID="projects">
+  <header class="mb-10">
+    <p class="text-xs font-bold uppercase tracking-[0.2em] text-primary">Portfolio / Selected work</p>
+    <h1 class="mt-3 text-4xl font-black tracking-tight sm:text-5xl">Projects with a purpose.</h1>
+    <p class="mt-5 max-w-2xl text-base leading-7 text-base-content/70">A selection of client projects and independent product work. Each project reflects a different part of my learning and practice in AI-assisted web development.</p>
+  </header>
+  <div class="grid gap-5 sm:grid-cols-2">
+    <article class="rounded-2xl border border-base-300 p-5">
+      <div class="mb-5 flex aspect-[16/9] items-end rounded-xl bg-gradient-to-br from-rose-950 via-red-900 to-stone-800 p-5 text-white"><span class="text-3xl font-black">YOLO.</span></div>
+      <p class="text-xs font-bold uppercase tracking-widest text-primary">Client project · E-commerce</p><h2 class="mt-2 text-2xl font-bold">YOLO Fashion</h2><p class="mt-3 text-sm leading-6 text-base-content/70">A fashion storefront experience with product presentation and an online customer journey.</p><p class="mt-4 text-xs text-base-content/55">Tools: Next.js · Vercel · Supabase · Klaviyo</p><a class="btn btn-outline btn-sm mt-5 rounded-full" href="https://yolo-fashion-landing-page.vercel.app/" target="_blank" rel="noreferrer">Visit live site ↗</a>
+    </article>
+    <article class="rounded-2xl border border-base-300 p-5">
+      <div class="mb-5 flex aspect-[16/9] items-end rounded-xl bg-gradient-to-br from-neutral-950 via-stone-800 to-amber-900 p-5 text-white"><span class="text-3xl font-semibold tracking-[0.18em]">CAAVIRO</span></div>
+      <p class="text-xs font-bold uppercase tracking-widest text-primary">Client project · E-commerce</p><h2 class="mt-2 text-2xl font-bold">Caaviro</h2><p class="mt-3 text-sm leading-6 text-base-content/70">An online shopping experience created to present a fashion collection and guide shoppers through the store.</p><p class="mt-4 text-xs text-base-content/55">Tool: Lovable</p><a class="btn btn-outline btn-sm mt-5 rounded-full" href="https://shopcaaviro.lovable.app/#shop" target="_blank" rel="noreferrer">Visit live site ↗</a>
+    </article>
+    <article class="rounded-2xl border border-base-300 p-5">
+      <div class="mb-5 flex aspect-[16/9] items-end rounded-xl bg-gradient-to-br from-slate-950 via-slate-800 to-cyan-950 p-5 text-white"><span class="text-3xl font-black">RIDE ON.</span></div>
+      <p class="text-xs font-bold uppercase tracking-widest text-primary">Landing page · Waitlist</p><h2 class="mt-2 text-2xl font-bold">ATV Landing Page</h2><p class="mt-3 text-sm leading-6 text-base-content/70">A landing page concept introducing an ATV offering and inviting visitors to join a waitlist.</p><p class="mt-4 text-xs text-base-content/55">Tool: Lovable</p><a class="btn btn-outline btn-sm mt-5 rounded-full" href="https://ride-on-waitlist.lovable.app" target="_blank" rel="noreferrer">Visit live site ↗</a>
+    </article>
+    <article class="rounded-2xl border border-base-300 p-5">
+      <div class="mb-5 flex aspect-[16/9] items-end rounded-xl bg-gradient-to-br from-fuchsia-950 via-rose-800 to-orange-900 p-5 text-white"><span class="text-3xl font-semibold">DIYAH'S BEAUTY</span></div>
+      <p class="text-xs font-bold uppercase tracking-widest text-primary">Client project · Beauty</p><h2 class="mt-2 text-2xl font-bold">Diyah's Beauty</h2><p class="mt-3 text-sm leading-6 text-base-content/70">A digital presence for a beauty business, created to introduce its brand and services online.</p><p class="mt-4 text-xs text-base-content/55">Tool: Lovable</p><a class="btn btn-outline btn-sm mt-5 rounded-full" href="https://diyahs-beauty-echo.lovable.app" target="_blank" rel="noreferrer">Visit live site ↗</a>
+    </article>
+    <article class="rounded-2xl border border-base-300 p-5">
+      <div class="mb-5 flex aspect-[16/9] items-end rounded-xl bg-gradient-to-br from-indigo-950 via-violet-900 to-fuchsia-900 p-5 text-white"><span class="text-2xl font-bold">PRESENTATION / EXPERIENCE</span></div>
+      <p class="text-xs font-bold uppercase tracking-widest text-primary">Client work · Interactive experience</p><h2 class="mt-2 text-2xl font-bold">Interactive Presentation</h2><p class="mt-3 text-sm leading-6 text-base-content/70">A browser-based presentation experience. The project is included as an example of a different format of digital work.</p><p class="mt-4 text-xs text-base-content/55">Tool: Lovable</p><a class="btn btn-outline btn-sm mt-5 rounded-full" href="https://pixel-perfect-snapshot-9113.lovable.app/?slide=5" target="_blank" rel="noreferrer">Open experience ↗</a>
+    </article>
+    <article class="rounded-2xl border border-base-300 bg-base-200 p-5">
+      <div class="mb-5 flex aspect-[16/9] items-end rounded-xl bg-gradient-to-br from-slate-950 via-blue-950 to-cyan-900 p-5 text-white"><span class="text-3xl font-black">COMMAND CENTER</span></div>
+      <p class="text-xs font-bold uppercase tracking-widest text-primary">Independent product concept · Web app</p><h2 class="mt-2 text-2xl font-bold">SEO Command Center</h2><p class="mt-3 text-sm leading-6 text-base-content/70">An SEO operations workspace concept for organising client projects, priorities and team workflows.</p><p class="mt-4 text-xs text-base-content/55">Stack: Next.js · Supabase · Vercel · GitHub</p><a class="btn btn-outline btn-sm mt-5 rounded-full" href="https://seo-command-center-puce.vercel.app" target="_blank" rel="noreferrer">Open application ↗</a>
+    </article>
   </div>
-
-  <HorizontalCard
-    title="Demo Project 1"
-    img="/post_img.webp"
-    desc="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
-    url="#"
-    badge="NEW"
-  />
-  <div class="divider my-0"></div>
-  <HorizontalCard
-    title="Demo Project 2"
-    img="/post_img.webp"
-    desc="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
-    url="#"
-  />
-
-  <div>
-    <div class="text-3xl w-full font-bold mb-5 mt-10">Projects Header</div>
+  <div class="mt-12 rounded-2xl bg-base-200 p-6">
+    <h2 class="text-xl font-bold">A note on my work</h2>
+    <p class="mt-2 text-sm leading-6 text-base-content/70">Some projects shown here were built for clients. Client brands and products remain their own; this portfolio presents the digital work I contributed to. Project details and tools are listed to the extent currently confirmed.</p>
   </div>
-
-  <HorizontalCard
-    title="Demo Project 3"
-    img="/post_img.webp"
-    desc="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
-    url="#"
-    badge="FOSS"
-  />
-  <div class="divider my-0"></div>
-  <HorizontalCard
-    title="Demo Project 4"
-    img="/post_img.webp"
-    desc="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
-    url="#"
-  />
-  <div class="divider my-0"></div>
-  <HorizontalCard
-    title="Demo Project 5"
-    img="/post_img.webp"
-    desc="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
-    url="#"
-  />
 </BaseLayout>
