@@ -1,78 +1,69 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
-import HorizontalCard from "../components/HorizontalCard.astro";
-import { getCollection } from "astro:content";
-import createSlug from "../lib/createSlug"
-
-const posts = (await getCollection("blog")).sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
-
-const last_posts = posts.slice(0, 3);
 ---
 
 <BaseLayout sideBarActiveItemID="home">
-  <div class="pb-12 mt-5">
-    <div class="text-xl py-1">Hey there 👋</div>
-    <div class="text-5xl font-bold">I'm Manuel Ernesto</div>
-    <div class="text-3xl py-3 font-bold">Software Engineer and Entrepreneur</div>
-    <div class="py-2">
-      <text class="text-lg">
-        This is <b>Astrofy</b> a free and open-source template for your Personal Portfolio Website built with Astro and TailwindCSS.
-        Create in minutes a website with Blog, CV, Project Section, Store and RSS Feed. I hope you find
-        it useful!
-      </text>
+  <section class="relative overflow-hidden rounded-3xl border border-base-300 bg-base-200 p-7 sm:p-10 lg:p-14">
+    <div class="pointer-events-none absolute -right-20 -top-24 h-64 w-64 rounded-full bg-primary opacity-10 blur-3xl"></div>
+    <div class="relative">
+      <p class="mb-5 text-xs font-bold uppercase tracking-[0.24em] text-primary">AI-assisted development · Web experiences · Digital products</p>
+      <p class="mb-2 text-lg text-base-content/70">Hello, I'm Olamide.</p>
+      <h1 class="max-w-3xl text-4xl font-black leading-[1.08] tracking-tight sm:text-6xl">I turn ideas into <span class="text-primary">digital experiences</span> people can use.</h1>
+      <p class="mt-6 max-w-2xl text-base leading-7 text-base-content/70 sm:text-lg">I build websites, e-commerce experiences and early-stage web applications using AI-assisted and low-code development tools. I enjoy taking an idea from a rough brief to a working online experience.</p>
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a class="btn btn-primary rounded-full px-6" href="/projects">Explore my work <span aria-hidden="true">↗</span></a>
+        <a class="btn btn-outline rounded-full px-6" href="mailto:salauolamid179@gmail.com">Get in touch</a>
+      </div>
+      <div class="mt-12 grid grid-cols-2 gap-4 border-t border-base-content/10 pt-6 sm:grid-cols-4">
+        <div><p class="text-xl font-bold">Websites</p><p class="mt-1 text-xs text-base-content/60">Brand and business sites</p></div>
+        <div><p class="text-xl font-bold">E-commerce</p><p class="mt-1 text-xs text-base-content/60">Digital storefronts</p></div>
+        <div><p class="text-xl font-bold">Web apps</p><p class="mt-1 text-xs text-base-content/60">Product concepts</p></div>
+        <div><p class="text-xl font-bold">AI tools</p><p class="mt-1 text-xs text-base-content/60">AI-assisted workflows</p></div>
+      </div>
     </div>
-    <div class="mt-8">
-      <a class="btn" href="https://twitter.com/manuelernestog" target="_blank"> Let's connect!</a>
-      <a href="https://github.com/manuelernestog/astrofy" target="_blank" class="btn btn-outline ml-5">
-        Get This template
+  </section>
+
+  <section class="mt-14">
+    <div class="mb-6 flex items-end justify-between gap-4">
+      <div><p class="text-xs font-bold uppercase tracking-[0.2em] text-primary">Selected work</p><h2 class="mt-2 text-3xl font-black tracking-tight">A few things I've built.</h2></div>
+      <a class="hidden text-sm font-semibold text-primary sm:inline" href="/projects">All projects ↗</a>
+    </div>
+    <div class="grid gap-4 sm:grid-cols-2">
+      <a href="https://yolo-fashion-landing-page.vercel.app/" target="_blank" rel="noreferrer" class="group rounded-2xl border border-base-300 bg-base-100 p-5 transition hover:-translate-y-1 hover:border-primary/50">
+        <div class="mb-5 flex aspect-[16/9] items-end rounded-xl bg-gradient-to-br from-rose-950 via-red-900 to-stone-800 p-5 text-white"><span class="text-3xl font-black tracking-tight">YOLO.</span></div>
+        <p class="text-xs font-bold uppercase tracking-widest text-primary">Client project · E-commerce</p><h3 class="mt-2 text-xl font-bold">YOLO Fashion</h3><p class="mt-2 text-sm leading-6 text-base-content/65">A fashion storefront experience, with product presentation and an online customer journey.</p><span class="mt-4 inline-block text-sm font-semibold">View live project ↗</span>
+      </a>
+      <a href="https://shopcaaviro.lovable.app/#shop" target="_blank" rel="noreferrer" class="group rounded-2xl border border-base-300 bg-base-100 p-5 transition hover:-translate-y-1 hover:border-primary/50">
+        <div class="mb-5 flex aspect-[16/9] items-end rounded-xl bg-gradient-to-br from-neutral-950 via-stone-800 to-amber-900 p-5 text-white"><span class="text-3xl font-semibold tracking-[0.18em]">CAAVIRO</span></div>
+        <p class="text-xs font-bold uppercase tracking-widest text-primary">Client project · E-commerce</p><h3 class="mt-2 text-xl font-bold">Caaviro</h3><p class="mt-2 text-sm leading-6 text-base-content/65">An online shopping experience designed to present a fashion collection and guide shoppers through the store.</p><span class="mt-4 inline-block text-sm font-semibold">View live project ↗</span>
+      </a>
+      <a href="https://ride-on-waitlist.lovable.app" target="_blank" rel="noreferrer" class="group rounded-2xl border border-base-300 bg-base-100 p-5 transition hover:-translate-y-1 hover:border-primary/50">
+        <div class="mb-5 flex aspect-[16/9] items-end rounded-xl bg-gradient-to-br from-slate-950 via-slate-800 to-cyan-950 p-5 text-white"><span class="text-3xl font-black">RIDE ON.</span></div>
+        <p class="text-xs font-bold uppercase tracking-widest text-primary">Landing page · Waitlist</p><h3 class="mt-2 text-xl font-bold">ATV Landing Page</h3><p class="mt-2 text-sm leading-6 text-base-content/65">A focused landing page concept built to introduce an ATV offering and capture waitlist interest.</p><span class="mt-4 inline-block text-sm font-semibold">View live project ↗</span>
+      </a>
+      <a href="https://diyahs-beauty-echo.lovable.app" target="_blank" rel="noreferrer" class="group rounded-2xl border border-base-300 bg-base-100 p-5 transition hover:-translate-y-1 hover:border-primary/50">
+        <div class="mb-5 flex aspect-[16/9] items-end rounded-xl bg-gradient-to-br from-fuchsia-950 via-rose-800 to-orange-900 p-5 text-white"><span class="text-3xl font-semibold">DIYAH'S BEAUTY</span></div>
+        <p class="text-xs font-bold uppercase tracking-widest text-primary">Client project · Beauty</p><h3 class="mt-2 text-xl font-bold">Diyah's Beauty</h3><p class="mt-2 text-sm leading-6 text-base-content/65">A digital presence for a beauty business, created to introduce its brand and services online.</p><span class="mt-4 inline-block text-sm font-semibold">View live project ↗</span>
       </a>
     </div>
-  </div>
+    <div class="mt-5 rounded-2xl border border-base-300 bg-base-200 p-5 sm:p-6">
+      <p class="text-xs font-bold uppercase tracking-widest text-primary">Product thinking</p><h3 class="mt-2 text-xl font-bold">Command Center</h3><p class="mt-2 max-w-2xl text-sm leading-6 text-base-content/70">An SEO operations workspace concept designed to help teams organise client work, priorities and delivery workflows in one place.</p><a href="https://seo-command-center-puce.vercel.app" target="_blank" rel="noreferrer" class="mt-4 inline-block text-sm font-semibold text-primary">Open application ↗</a>
+    </div>
+  </section>
 
-  <div>
-    <div class="text-3xl w-full font-bold mb-2">My last projects {"</>"}</div>
-  </div>
+  <section class="mt-14 rounded-3xl bg-neutral p-7 text-neutral-content sm:p-10">
+    <p class="text-xs font-bold uppercase tracking-[0.2em] text-primary-content/70">Tools I work with</p>
+    <h2 class="mt-2 text-3xl font-black">From idea to live experience.</h2>
+    <p class="mt-4 max-w-2xl leading-7 text-neutral-content/70">My current toolkit includes AI-assisted builders and modern web platforms. I choose tools based on the needs of each project and continue building my development skills through hands-on work.</p>
+    <div class="mt-6 flex flex-wrap gap-2">
+      {['Lovable','Vercel','Next.js','Supabase','GitHub','AI-assisted development','Low-code workflows'].map((tool) => <span class="rounded-full border border-white/20 px-4 py-2 text-sm">{tool}</span>)}
+    </div>
+  </section>
 
-  <HorizontalCard
-    title="Demo Project 1"
-    img="/post_img.webp"
-    desc="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
-    url="#"
-    badge="NEW"
-  />
-  <div class="divider my-0"></div>
-  <HorizontalCard
-    title="Demo Project 2"
-    img="/post_img.webp"
-    desc="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
-    url="#"
-  />
-  <div class="divider my-0"></div>
-  <HorizontalCard
-    title="Demo Project 3"
-    img="/post_img.webp"
-    desc="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
-    url="#"
-    badge="FOSS"
-  />
-
-  <div>
-    <div class="text-3xl w-full font-bold mb-5 mt-10">Latest from blog</div>
-  </div>
-
-  {
-    last_posts.map((post) => (
-      <>
-        <HorizontalCard
-          title={post.data.title}
-          img={post.data.heroImage}
-          desc={post.data.description}
-          url={"/blog/" + createSlug(post.data.title, post.slug)}
-          target="_self"
-          badge={post.data.badge}
-        />
-        <div class="divider my-0" />
-      </>
-    ))
-  }
+  <section class="my-14 text-center">
+    <p class="text-xs font-bold uppercase tracking-[0.2em] text-primary">Have an idea?</p>
+    <h2 class="mx-auto mt-3 max-w-2xl text-3xl font-black tracking-tight sm:text-4xl">Let's make something useful.</h2>
+    <p class="mx-auto mt-3 max-w-xl text-base-content/65">I'm open to opportunities to build, learn and contribute to thoughtful digital products.</p>
+    <a class="btn btn-primary mt-6 rounded-full px-8" href="mailto:salauolamid179@gmail.com">Contact Olamide ↗</a>
+  </section>
 </BaseLayout>
